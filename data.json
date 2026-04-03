@@ -1,0 +1,35 @@
+{
+  "app": {
+    "name": "Play & Earn",
+    "version": "1.0",
+    "status": "online"
+  },
+  "user": {
+    "id": "user_001",
+    "name": "Sachin",
+    "coins": 250,
+    "level": 3
+  },
+  "rewards": [
+    {
+      "id": "reward_1",
+      "title": "Google Play Code ₹10",
+      "coins_required": 100
+    },
+    {
+      "id": "reward_2",
+      "title": "Free Fire Skin",
+      "coins_required": 200
+    },
+    {
+      "id": "reward_3",
+      "title": "Amazon Voucher ₹50",
+      "coins_required": 500
+    }
+  ],
+  "announcements": [
+    "🔥 New tournament live!",
+    "🎁 Double coins event today",
+    "⚡ Redeem system updated"
+  ]
+}
